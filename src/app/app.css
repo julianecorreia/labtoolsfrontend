@@ -1,0 +1,153 @@
+/* ===== Reset & base ===== */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #0a0a0a;
+  color: #f5f5f5;
+  line-height: 1.5;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: #111;
+  padding: 14px 22px;
+  border-bottom: 1px solid #222;
+}
+.brand { font-weight: 600; }
+
+/* ===== Container & Card ===== */
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 16px;
+  display: grid;
+  gap: 20px;
+}
+.card {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 20px;
+}
+.card h2 { margin: 0 0 14px; font-size: 1.1rem; }
+
+/* ===== Form ===== */
+.form-grid { display: grid; gap: 16px; }
+label { font-size: .9rem; color: #bbb; }
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #111;
+  color: #f5f5f5;
+}
+input::placeholder { color: #666; }
+
+form .actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+  gap: 10px;
+}
+
+/* ===== Toolbar ===== */
+.toolbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.toolbar input { flex: 1; }
+
+/* ===== Botões ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background .2s;
+}
+.btn.primary { background: #3b82f6; color: #fff; }
+.btn.primary:hover { background: #2563eb; }
+
+.btn.success { background: #16a34a; color: #fff; }
+.btn.success:hover { background: #15803d; }
+
+.btn.danger { background: #ef4444; color: #fff; }
+.btn.danger:hover { background: #b91c1c; }
+
+.btn.ghost { background: transparent; color: #aaa; border: 1px solid #333; }
+.btn.ghost:hover { color: #fff; }
+
+/* ===== Ícones ===== */
+.icon {
+  width: 16px; height: 16px;
+  background: currentColor;
+  -webkit-mask-size: contain; mask-size: contain;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-position: center; mask-position: center;
+}
+
+/* ===== Tabela ===== */
+.table-wrap { overflow-x: auto; }
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .95rem;
+}
+.table th, .table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #2a2a2a;
+  text-align: left;
+}
+.table th {
+  color: #bbb;
+  font-weight: 600;
+  background: #111;
+}
+.table th.th-actions,
+.table td.actions {
+  text-align: right;
+}
+.table tr:hover { background: #222; }
+
+/* Alinhamento Ações */
+.table td.actions {
+  text-align: right;
+  white-space: nowrap;
+}
+.table td.actions .btn {
+  padding: 6px 10px;
+  min-width: 36px;
+  justify-content: center;
+}
+.table td.actions .btn span:not(.icon) {
+  display: none;
+}
+
+/* ===== Ícones SVG ===== */
+/* salvar */
+.icon.save {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M17 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7l-4-4zm-3 16H7v-6h7v6zm1-10H6V5h9v4z'/%3E%3C/svg%3E");
+}
+/* desfazer */
+.icon.undo {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6a6 6 0 1 1-6-6z'/%3E%3C/svg%3E");
+}
+/* buscar */
+.icon.search {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79L20 21.5 21.5 20 15.5 14zM9.5 14A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z'/%3E%3C/svg%3E");
+}
+/* editar */
+.icon.edit {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.42l-2.34-2.34a1 1 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.84-1.82z'/%3E%3C/svg%3E");
+}
+/* excluir */
+.icon.trash {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M6 7h12v2H6l1 10h8l1-10H8m3-6h2l1 1h4v2H5V2h4l1 1z'/%3E%3C/svg%3E");
+}
